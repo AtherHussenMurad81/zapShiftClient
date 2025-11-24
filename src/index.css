@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+@plugin "daisyui" {
+  themes: light --default;
+}
+
+@plugin "daisyui/theme" {
+  name: "light";
+  --color-primary: #caeb66;
+  --color-green: #03373d;
+  --color-secondary: #0b0b0b;
+}
